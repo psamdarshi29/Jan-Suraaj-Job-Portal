@@ -8,15 +8,16 @@
 <title>जन सुराज रोजगार मंच</title>
 <style>
   :root{
-    --bg:#eef3ef;
+    --bg:#f7f1de;
     --surface:#ffffff;
-    --surface-alt:#e3eae4;
-    --ink:#16302a;
-    --ink-soft:#4a5f58;
-    --border:#c9d6cd;
-    --brand:#0f6b5c;
-    --brand-strong:#0b5346;
-    --brand-ink:#ffffff;
+    --surface-alt:#efe6c8;
+    --ink:#2a2210;
+    --ink-soft:#6b5f3e;
+    --border:#ddd0a0;
+    --brand:#f0b429;
+    --brand-strong:#d89614;
+    --brand-ink:#241c03;
+    --brand-text:#8a6300;
     --accent:#c97b2e;
     --accent-ink:#2a1a06;
     --blue-collar:#b4562f;
@@ -29,7 +30,7 @@
     --warn-bg:#f7e9cf;
     --critical:#b3312c;
     --critical-bg:#f7dcd9;
-    --shadow: 0 1px 2px rgba(20,40,32,.06), 0 6px 20px -8px rgba(20,40,32,.18);
+    --shadow: 0 1px 2px rgba(35,25,8,.07), 0 6px 20px -8px rgba(35,25,8,.2);
     --radius: 10px;
     --font-display: Georgia, 'Noto Serif', 'Times New Roman', serif;
     --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Roboto, sans-serif;
@@ -37,15 +38,16 @@
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
-      --bg:#0e1613;
-      --surface:#16211d;
-      --surface-alt:#1d2a24;
-      --ink:#e7efe9;
-      --ink-soft:#a9bdb2;
-      --border:#2b3a33;
-      --brand:#3fa98b;
-      --brand-strong:#63c1a4;
-      --brand-ink:#08150f;
+      --bg:#181207;
+      --surface:#221a0c;
+      --surface-alt:#2b2212;
+      --ink:#f3ead2;
+      --ink-soft:#b9ab84;
+      --border:#3d3118;
+      --brand:#f5c542;
+      --brand-strong:#f9d46e;
+      --brand-ink:#241c03;
+      --brand-text:#f5c542;
       --accent:#e3a552;
       --accent-ink:#2a1a06;
       --blue-collar:#d98457;
@@ -62,15 +64,16 @@
     }
   }
   :root[data-theme="dark"]{
-    --bg:#0e1613;
-    --surface:#16211d;
-    --surface-alt:#1d2a24;
-    --ink:#e7efe9;
-    --ink-soft:#a9bdb2;
-    --border:#2b3a33;
-    --brand:#3fa98b;
-    --brand-strong:#63c1a4;
-    --brand-ink:#08150f;
+    --bg:#181207;
+    --surface:#221a0c;
+    --surface-alt:#2b2212;
+    --ink:#f3ead2;
+    --ink-soft:#b9ab84;
+    --border:#3d3118;
+    --brand:#f5c542;
+    --brand-strong:#f9d46e;
+    --brand-ink:#241c03;
+    --brand-text:#f5c542;
     --accent:#e3a552;
     --accent-ink:#2a1a06;
     --blue-collar:#d98457;
@@ -97,7 +100,7 @@
   }
   h1,h2,h3,h4{font-family:var(--font-display); font-weight:700; text-wrap:balance; margin:0; color:var(--ink);}
   p{margin:0;}
-  a{color:var(--brand);}
+  a{color:var(--brand-text);}
   button{font-family:inherit; font-size:inherit;}
   input,select,textarea{font-family:inherit; font-size:14px;}
   .num{font-variant-numeric:tabular-nums; font-family:var(--font-mono);}
@@ -130,7 +133,7 @@
   .navlink:hover{background:var(--surface-alt); color:var(--ink);}
   .navlink.active{background:var(--brand); color:var(--brand-ink);}
   .navlink .badge{margin-left:auto; font-size:11px; background:var(--surface-alt); color:var(--ink-soft); padding:1px 7px; border-radius:20px; font-family:var(--font-mono);}
-  .navlink.active .badge{background:rgba(255,255,255,.22); color:var(--brand-ink);}
+  .navlink.active .badge{background:rgba(36,28,3,.14); color:var(--brand-ink);}
 
   .nav-section-label{font-size:10.5px; text-transform:uppercase; letter-spacing:.08em; color:var(--ink-soft); padding:0 10px; margin-top:4px;}
 
@@ -145,12 +148,6 @@
   .hamburger{display:none; background:none; border:1px solid var(--border); border-radius:8px; width:36px; height:36px; align-items:center; justify-content:center; cursor:pointer; color:var(--ink);}
   .topbar h2{font-size:19px;}
   .role-toggle{margin-left:auto; display:flex; align-items:center; gap:8px; flex-wrap:wrap; justify-content:flex-end;}
-  .role-pill{
-    font-size:12px; padding:5px 12px; border-radius:20px; font-weight:600; letter-spacing:.02em;
-    display:flex; align-items:center; gap:6px;
-  }
-  .role-pill.viewer{background:var(--white-collar-bg); color:var(--white-collar);}
-  .role-pill.admin{background:var(--accent); color:var(--accent-ink);}
   .btn{
     border-radius:8px; border:1px solid var(--border); background:var(--surface); color:var(--ink);
     padding:8px 14px; cursor:pointer; font-weight:600; display:inline-flex; align-items:center; gap:7px; white-space:nowrap;
@@ -177,11 +174,11 @@
     border-radius:14px; padding:30px 28px; display:flex; flex-direction:column; gap:10px; position:relative; overflow:hidden;
   }
   .hero h1{color:var(--brand-ink); font-size:clamp(22px,4vw,30px);}
-  .hero p{color:rgba(255,255,255,.88); max-width:60ch; font-size:14.5px;}
+  .hero p{color:rgba(36,28,3,.78); max-width:60ch; font-size:14.5px;}
   .hero .hero-actions{display:flex; gap:10px; margin-top:8px; flex-wrap:wrap;}
-  .hero .btn.primary{background:var(--accent); border-color:var(--accent); color:var(--accent-ink);}
-  .hero .btn.ghost{background:rgba(255,255,255,.14); color:#fff; border-color:rgba(255,255,255,.3);}
-  .hero .btn.ghost:hover{background:rgba(255,255,255,.24);}
+  .hero .btn.primary{background:var(--brand-ink); border-color:var(--brand-ink); color:var(--brand);}
+  .hero .btn.ghost{background:rgba(36,28,3,.1); color:var(--brand-ink); border-color:rgba(36,28,3,.28);}
+  .hero .btn.ghost:hover{background:rgba(36,28,3,.18);}
 
   .stat-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:14px;}
   .stat-tile{padding:16px 18px; display:flex; flex-direction:column; gap:4px;}
@@ -190,7 +187,7 @@
 
   .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:14px;}
   .step{padding:18px; display:flex; flex-direction:column; gap:8px;}
-  .step .step-num{font-family:var(--font-mono); font-size:11px; color:var(--brand); font-weight:700; letter-spacing:.06em;}
+  .step .step-num{font-family:var(--font-mono); font-size:11px; color:var(--brand-text); font-weight:700; letter-spacing:.06em;}
   .step h4{font-size:15.5px;}
   .step p{font-size:13px; color:var(--ink-soft);}
 
@@ -204,7 +201,7 @@
 
   /* ---------- forms ---------- */
   .form-section{display:flex; flex-direction:column; gap:14px;}
-  .form-section-title{display:flex; align-items:center; gap:8px; font-size:14px; font-weight:700; color:var(--brand); padding-bottom:8px; border-bottom:1px solid var(--border);}
+  .form-section-title{display:flex; align-items:center; gap:8px; font-size:14px; font-weight:700; color:var(--brand-text); padding-bottom:8px; border-bottom:1px solid var(--border);}
   .form-grid{display:grid; grid-template-columns:1fr 1fr; gap:14px 16px;}
   .field{display:flex; flex-direction:column; gap:5px;}
   .field.full{grid-column:1/-1;}
@@ -242,14 +239,14 @@
   .skill-suggest button{
     border:1px dashed var(--border); background:none; border-radius:20px; padding:3px 10px; font-size:11.5px; cursor:pointer; color:var(--ink-soft);
   }
-  .skill-suggest button:hover{border-color:var(--brand); color:var(--brand);}
+  .skill-suggest button:hover{border-color:var(--brand); color:var(--brand-text);}
 
   .upload-box{
     border:1.5px dashed var(--border); border-radius:10px; padding:20px; text-align:center; cursor:pointer; background:var(--bg);
     display:flex; flex-direction:column; align-items:center; gap:6px;
   }
   .upload-box:hover{border-color:var(--brand);}
-  .upload-box svg{width:26px; height:26px; color:var(--brand);}
+  .upload-box svg{width:26px; height:26px; color:var(--brand-text);}
   .upload-box b{font-size:13.5px;}
   .upload-box span{font-size:11.5px; color:var(--ink-soft);}
   .resume-preview{background:var(--surface-alt); border-radius:8px; padding:10px 12px; font-size:12px; color:var(--ink-soft); max-height:110px; overflow-y:auto; font-family:var(--font-mono); white-space:pre-wrap;}
@@ -287,13 +284,13 @@
 
   /* ---------- categories & jobs ---------- */
   .cat-groups{display:flex; flex-direction:column; gap:26px;}
-  .cat-group-title{font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.07em; color:var(--brand); margin:0 0 10px; padding-bottom:7px; border-bottom:1px solid var(--border);}
+  .cat-group-title{font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.07em; color:var(--brand-text); margin:0 0 10px; padding-bottom:7px; border-bottom:1px solid var(--border);}
   .cat-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px;}
   .cat-card{padding:16px 17px; cursor:pointer; display:flex; flex-direction:column; gap:9px; transition:border-color .15s;}
   .cat-card:hover{border-color:var(--brand);}
   .cat-card .top{display:flex; justify-content:space-between; align-items:flex-start; gap:8px;}
   .cat-card h4{font-size:15px;}
-  .cat-card .count{font-family:var(--font-mono); font-size:22px; font-weight:700; color:var(--brand);}
+  .cat-card .count{font-family:var(--font-mono); font-size:22px; font-weight:700; color:var(--brand-text);}
   .cat-card .count-l{font-size:10.5px; color:var(--ink-soft); text-transform:uppercase; letter-spacing:.05em;}
   .cat-card .foot{display:flex; justify-content:space-between; align-items:center; font-size:11.5px; color:var(--ink-soft); border-top:1px solid var(--border); padding-top:9px;}
 
@@ -308,7 +305,7 @@
   .job-card .foot{display:flex; gap:8px; margin-top:4px;}
 
   .back-link{display:inline-flex; align-items:center; gap:5px; font-size:12.5px; color:var(--ink-soft); cursor:pointer; background:none; border:none; padding:0; font-weight:600;}
-  .back-link:hover{color:var(--brand);}
+  .back-link:hover{color:var(--brand-text);}
   .back-link svg{width:13px;height:13px;}
 
   .detail-list{display:flex; flex-direction:column; gap:10px;}
@@ -317,7 +314,7 @@
   .detail-row .who span{font-size:11.5px; color:var(--ink-soft);}
 
   /* ---------- modal / toast ---------- */
-  .overlay{position:fixed; inset:0; background:rgba(10,20,16,.5); display:none; align-items:center; justify-content:center; z-index:100; padding:16px;}
+  .overlay{position:fixed; inset:0; background:rgba(20,14,4,.5); display:none; align-items:center; justify-content:center; z-index:100; padding:16px;}
   .overlay.show{display:flex;}
   .modal{background:var(--surface); border-radius:12px; padding:22px; width:100%; max-width:380px; box-shadow:var(--shadow); display:flex; flex-direction:column; gap:12px;}
   .modal h3{font-size:16px;}
@@ -326,9 +323,8 @@
 
   #toast-wrap{position:fixed; bottom:18px; right:18px; z-index:200; display:flex; flex-direction:column; gap:8px;}
   .toast{background:var(--ink); color:var(--bg); padding:11px 16px; border-radius:9px; font-size:13px; box-shadow:var(--shadow); max-width:280px;}
-  :root[data-theme="dark"] .toast, .toast{background:var(--brand-strong); color:#fff;}
 
-  .drawer-backdrop{display:none; position:fixed; inset:0; background:rgba(10,20,16,.5); z-index:39;}
+  .drawer-backdrop{display:none; position:fixed; inset:0; background:rgba(20,14,4,.5); z-index:39;}
   .drawer-backdrop.show{display:block;}
 
   @media (max-width:900px){
@@ -361,7 +357,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="3.4"/><path d="M3.5 20c1-3.8 3.8-6 6.5-6s5.5 2.2 6.5 6"/><path d="M18 8h4M20 6v4"/></svg>
         <span id="navAddPersonLabel">Add / Register</span>
       </button>
-      <button class="navlink" data-view="people" data-admin-only="1">
+      <button class="navlink" data-view="people">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 9.5V20"/></svg>
         <span data-i18n="navPeople">People Database</span> <span class="badge" id="navPeopleCount">0</span>
       </button>
@@ -387,8 +383,6 @@
       <h2 id="topbarTitle">Overview</h2>
       <div class="role-toggle">
         <button class="btn small" id="langToggleBtn" type="button">हिंदी</button>
-        <span class="role-pill" id="rolePill">Viewer</span>
-        <button class="btn small" id="roleSwitchBtn">Switch to Staff Mode</button>
       </div>
     </div>
 
@@ -610,7 +604,7 @@
         <h2 data-i18n="jobsHeading">Jobs</h2>
         <p data-i18n="jobsSub">Openings by category, posted by our team.</p>
       </div>
-      <div id="jobFormWrap" data-admin-only="1"></div>
+      <div id="jobFormWrap"></div>
       <div class="toolbar">
         <select id="jobFilterCategory"><option value="" data-i18n="allCategories">All categories</option></select>
         <select id="jobFilterStatus"><option value="open" data-i18n="openOnly">Open only</option><option value="" data-i18n="includeClosed">Include closed</option></select>
@@ -746,7 +740,6 @@ const EDU_WHITE_LEVELS = ["Graduate","B.Ed","Post Graduate","Professional Degree
    STATE
    ============================================================ */
 let DB = {people:[], jobs:[]};
-let ROLE = localStorage.getItem("brs_role") || "viewer";
 let LANG = localStorage.getItem("brs_lang") || "en";
 
 /* ============================================================
@@ -756,14 +749,13 @@ const STRINGS = {
   en: {
     brandName:"Jan Suraaj Job Portal (JSJP)", brandSub:"Rojgar Setu — Workforce Registry",
     navOverview:"Overview", navPeople:"People Database", navCategories:"Categories", navJobs:"Jobs",
-    navAddPersonAdmin:"Add / Register", navAddPersonViewer:"Register Yourself",
+    navAddPerson:"Add / Register",
     sidebarFoot:"Demo prototype — data lives only in this browser. No information is sent anywhere.",
     overview:"Overview", registerPerson:"Register a Person", peopleDb:"People Database", jobCategories:"Job Categories", jobsTitle:"Jobs",
-    viewerLabel:"Viewer", staffLabel:"Staff mode", switchToStaff:"Switch to Staff Mode", switchToViewer:"Switch to Viewer",
     heroTitle:"Every skilled worker in Bihar, one registry away from the right job.",
-    heroDesc:"Jan Suraaj Rojgar Setu collects a person's details once — education, skills, home district — and automatically sorts them into a job category, from plumbing and carpentry to IT and teaching. Viewers browse by category and open jobs; our team manages the matching.",
+    heroDesc:"Jan Suraaj Rojgar Setu collects a person's details once — education, skills, home district — and automatically sorts them into a job category, from plumbing and carpentry to IT and teaching. Browse by category and open jobs, or register someone new.",
     browseCategories:"Browse Categories", seeOpenJobs:"See Open Jobs",
-    heroAddAdmin:"+ Add a Person", heroAddViewer:"+ Register Yourself",
+    heroAdd:"+ Add a Person",
     statPeopleL:"People registered", statDistrictsL:"Districts covered", statCategoriesL:"Active categories", statJobsL:"Open jobs",
     howItWorks:"How it works",
     step1Num:"STEP 1", step1Title:"Register", step1Desc:"Our team adds a person's details — by hand or by uploading their resume for auto-fill — including district, Vidhan Sabha area, education and skills.",
@@ -773,9 +765,8 @@ const STRINGS = {
     noteLi1:"All data currently lives in your browser's local storage only — closing it on another device starts empty. Use Export/Import (in People Database) to move a demo data set around.",
     noteLi2:"Vidhan Sabha constituency lists are indicative for this demo and should be checked against the official ECI delimitation list before real use.",
     noteLi3:"Production version would need: a real database, consent & data-protection handling for personal info, phone/WhatsApp verification, and real resume/PDF parsing.",
-    addPersonHeadingAdmin:"Register a Person", addPersonHeadingViewer:"Register Yourself",
+    addPersonHeadingAdmin:"Register a Person",
     addPersonSubAdmin:"Upload a resume to auto-fill what we can read, then check every field before saving.",
-    addPersonSubViewer:"Add your own details below — upload your resume to auto-fill what we can read, or just fill it in by hand. Our team reviews new entries and reaches out about jobs that fit.",
     secResume:"Resume (optional)", uploadBoxTitle:"Upload resume to auto-fill",
     uploadBoxSub:".txt reads and fills the form automatically · PDF/DOC/image attach as-is (fill manually)",
     extractedText:"Extracted text (auto-read)",
@@ -816,13 +807,8 @@ const STRINGS = {
     jobLblDistrict:"District", anyDistrict:"Any district", jobLblWage:"Wage / salary", jobLblVacancies:"Vacancies",
     jobLblDesc:"Description", jobPhTitle:"e.g. Residential Electrician", jobPhEmployer:"e.g. Shanti Housing Contractors",
     jobPhWage:"e.g. ₹12,000–15,000/month", jobPhDesc:"Requirements, shift, contact process...", btnPostJob:"Post Job",
-    matchingCandidates:"Matching candidates", btnClose:"Close", btnReopen:"Reopen", btnDelete:"Delete", imInterested:"I'm interested", interestedWord:"interested",
-    openingWord:"opening", openingsWord:"openings", notSpecified:"Not specified",
-    staffSigninTitle:"Staff sign-in (demo)", staffSigninDesc:"This is a placeholder check for the demo — not real authentication. Passcode: <b>setu123</b>",
-    passcodeLabel:"Passcode", passcodePh:"Enter passcode", btnCancel:"Cancel", btnEnter:"Enter",
-    switchedViewer:"Switched to Viewer mode.", welcomeStaff:"Welcome — staff mode on.", wrongPasscode:"Wrong passcode. Try setu123.",
-    thanksName:"Thanks", addedUnder:"You've been added under:", professionalWord:"professional", skilledTradeWord:"skilled trade",
-    teamReviews:"Our team reviews new entries and will reach out if a matching job opens up in", seeOpenJobsBtn:"See open jobs",
+    matchingCandidates:"Matching candidates", btnClose:"Close", btnReopen:"Reopen", btnDelete:"Delete",
+    openingWord:"opening", openingsWord:"openings", notSpecified:"Not specified", btnCancel:"Cancel",
     personAdded:"added to the database.", personUpdated:"Details updated for",
     resumeReadToast:"Resume read — auto-filled fields are outlined. Please review.",
     resumeManualToast:"Automatic reading works for .txt files in this demo. Please fill the form manually — the file is attached for reference.",
@@ -839,19 +825,18 @@ const STRINGS = {
     sameDistrict:"Same district", noCandidatesYet:"No one registered in this category yet.",
     candidatesFor:"Candidates for",
     errNameRequired:"Full name is required.", errParentRequired:"Enter at least one of father's or mother's name.", errDistrictRequired:"District is required.",
-    jobPosted:"Job posted:", statusOpen:"open", statusClosed:"closed", interestThanks:"Thanks — noted your interest. Our team follows up with shortlisted candidates."
+    jobPosted:"Job posted:", statusOpen:"open", statusClosed:"closed"
   },
   hi: {
     brandName:"जन सुराज रोजगार मंच", brandSub:"वर्कफ़ोर्स रजिस्ट्री",
     navOverview:"परिचय", navPeople:"लोगों का डेटाबेस", navCategories:"श्रेणियाँ", navJobs:"नौकरियाँ",
-    navAddPersonAdmin:"जोड़ें / पंजीकरण करें", navAddPersonViewer:"अपना पंजीकरण करें",
+    navAddPerson:"जोड़ें / पंजीकरण करें",
     sidebarFoot:"यह डेमो है — डेटा केवल इसी ब्राउज़र में रहता है, कहीं भेजा नहीं जाता।",
     overview:"परिचय", registerPerson:"व्यक्ति का पंजीकरण करें", peopleDb:"लोगों का डेटाबेस", jobCategories:"नौकरी श्रेणियाँ", jobsTitle:"नौकरियाँ",
-    viewerLabel:"दर्शक", staffLabel:"स्टाफ मोड", switchToStaff:"स्टाफ मोड में जाएं", switchToViewer:"दर्शक मोड में जाएं",
     heroTitle:"बिहार का हर कुशल कामगार, सही नौकरी से बस एक रजिस्ट्री दूर।",
-    heroDesc:"जन सुराज रोजगार मंच हर व्यक्ति की जानकारी — शिक्षा, कौशल, गृह ज़िला — एक बार लेता है और उसे अपने आप सही श्रेणी में डाल देता है, चाहे प्लंबिंग-बढ़ईगीरी हो या आईटी-शिक्षण। दर्शक श्रेणी और खुली नौकरियाँ देख सकते हैं; मिलान का काम हमारी टीम करती है।",
+    heroDesc:"जन सुराज रोजगार मंच हर व्यक्ति की जानकारी — शिक्षा, कौशल, गृह ज़िला — एक बार लेता है और उसे अपने आप सही श्रेणी में डाल देता है, चाहे प्लंबिंग-बढ़ईगीरी हो या आईटी-शिक्षण। श्रेणी और खुली नौकरियाँ देखें, या किसी नए व्यक्ति का पंजीकरण करें।",
     browseCategories:"श्रेणियाँ देखें", seeOpenJobs:"खुली नौकरियाँ देखें",
-    heroAddAdmin:"+ व्यक्ति जोड़ें", heroAddViewer:"+ अपना पंजीकरण करें",
+    heroAdd:"+ व्यक्ति जोड़ें",
     statPeopleL:"पंजीकृत लोग", statDistrictsL:"शामिल ज़िले", statCategoriesL:"सक्रिय श्रेणियाँ", statJobsL:"खुली नौकरियाँ",
     howItWorks:"यह कैसे काम करता है",
     step1Num:"चरण 1", step1Title:"पंजीकरण", step1Desc:"हमारी टीम व्यक्ति की जानकारी दर्ज करती है — हाथ से या रिज़्यूमे अपलोड करके — जिसमें ज़िला, विधानसभा क्षेत्र, शिक्षा और कौशल शामिल हैं।",
@@ -861,9 +846,8 @@ const STRINGS = {
     noteLi1:"अभी सारा डेटा केवल आपके ब्राउज़र के लोकल स्टोरेज में है — किसी और डिवाइस पर खोलने पर यह खाली मिलेगा। डेमो डेटा को इधर-उधर ले जाने के लिए एक्सपोर्ट/इम्पोर्ट (लोगों के डेटाबेस में) का उपयोग करें।",
     noteLi2:"इस डेमो में विधानसभा क्षेत्रों की सूची अनुमानित है और असली उपयोग से पहले आधिकारिक ECI परिसीमन सूची से मिलान करना चाहिए।",
     noteLi3:"असली संस्करण के लिए ज़रूरी होगा: एक वास्तविक डेटाबेस, व्यक्तिगत जानकारी के लिए सहमति एवं डेटा-सुरक्षा प्रबंधन, फ़ोन/व्हाट्सऐप सत्यापन, और असली रिज़्यूमे/PDF पार्सिंग।",
-    addPersonHeadingAdmin:"व्यक्ति का पंजीकरण करें", addPersonHeadingViewer:"अपना पंजीकरण करें",
+    addPersonHeadingAdmin:"व्यक्ति का पंजीकरण करें",
     addPersonSubAdmin:"रिज़्यूमे अपलोड करें ताकि जो पढ़ा जा सके वह अपने आप भर जाए, फिर सेव करने से पहले हर फ़ील्ड जांच लें।",
-    addPersonSubViewer:"नीचे अपनी जानकारी भरें — रिज़्यूमे अपलोड करें ताकि जो पढ़ा जा सके वह अपने आप भर जाए, या हाथ से भरें। हमारी टीम नई प्रविष्टियों की समीक्षा करती है और उपयुक्त नौकरी होने पर संपर्क करती है।",
     secResume:"रिज़्यूमे (वैकल्पिक)", uploadBoxTitle:"रिज़्यूमे अपलोड करें (ऑटो-फिल के लिए)",
     uploadBoxSub:".txt फ़ाइल पढ़कर फॉर्म अपने आप भर देता है · PDF/DOC/इमेज संलग्न होंगी (हाथ से भरें)",
     extractedText:"निकाला गया टेक्स्ट (ऑटो-रीड)",
@@ -904,13 +888,8 @@ const STRINGS = {
     jobLblDistrict:"ज़िला", anyDistrict:"कोई भी ज़िला", jobLblWage:"वेतन", jobLblVacancies:"रिक्तियां",
     jobLblDesc:"विवरण", jobPhTitle:"उदा. रेज़िडेंशियल इलेक्ट्रीशियन", jobPhEmployer:"उदा. शांति हाउसिंग कॉन्ट्रैक्टर्स",
     jobPhWage:"उदा. ₹12,000–15,000/माह", jobPhDesc:"आवश्यकताएं, शिफ्ट, संपर्क प्रक्रिया...", btnPostJob:"नौकरी पोस्ट करें",
-    matchingCandidates:"मिलते-जुलते उम्मीदवार", btnClose:"बंद करें", btnReopen:"फिर से खोलें", btnDelete:"हटाएं", imInterested:"मुझे रुचि है", interestedWord:"रुचि रखते हैं",
-    openingWord:"रिक्ति", openingsWord:"रिक्तियां", notSpecified:"निर्दिष्ट नहीं",
-    staffSigninTitle:"स्टाफ साइन-इन (डेमो)", staffSigninDesc:"यह डेमो के लिए एक जगह-भराव जांच है — असली प्रमाणीकरण नहीं। पासकोड: <b>setu123</b>",
-    passcodeLabel:"पासकोड", passcodePh:"पासकोड दर्ज करें", btnCancel:"रद्द करें", btnEnter:"दर्ज करें",
-    switchedViewer:"दर्शक मोड में स्विच किया गया।", welcomeStaff:"स्वागत है — स्टाफ मोड चालू।", wrongPasscode:"गलत पासकोड। setu123 आज़माएं।",
-    thanksName:"धन्यवाद", addedUnder:"आपको इस श्रेणी में जोड़ा गया है:", professionalWord:"पेशेवर", skilledTradeWord:"कुशल दस्तकारी",
-    teamReviews:"हमारी टीम नई प्रविष्टियों की समीक्षा करती है और यदि इस ज़िले में उपयुक्त नौकरी खुलती है तो संपर्क करेगी —", seeOpenJobsBtn:"खुली नौकरियाँ देखें",
+    matchingCandidates:"मिलते-जुलते उम्मीदवार", btnClose:"बंद करें", btnReopen:"फिर से खोलें", btnDelete:"हटाएं",
+    openingWord:"रिक्ति", openingsWord:"रिक्तियां", notSpecified:"निर्दिष्ट नहीं", btnCancel:"रद्द करें",
     personAdded:"डेटाबेस में जोड़ा गया।", personUpdated:"जानकारी अपडेट की गई —",
     resumeReadToast:"रिज़्यूमे पढ़ा गया — ऑटो-फिल फ़ील्ड हाइलाइट की गई हैं। कृपया जांच लें।",
     resumeManualToast:"इस डेमो में केवल .txt फ़ाइलें अपने आप पढ़ी जाती हैं। कृपया फॉर्म हाथ से भरें — फ़ाइल संदर्भ के लिए संलग्न है।",
@@ -927,7 +906,7 @@ const STRINGS = {
     sameDistrict:"वही ज़िला", noCandidatesYet:"इस श्रेणी में अभी तक कोई पंजीकृत नहीं है।",
     candidatesFor:"इनके लिए उम्मीदवार —",
     errNameRequired:"पूरा नाम आवश्यक है।", errParentRequired:"पिता या माता में से कम से कम एक का नाम दर्ज करें।", errDistrictRequired:"ज़िला आवश्यक है।",
-    jobPosted:"नौकरी पोस्ट की गई:", statusOpen:"खुली", statusClosed:"बंद", interestThanks:"धन्यवाद — आपकी रुचि दर्ज कर ली गई है। हमारी टीम शॉर्टलिस्ट किए गए उम्मीदवारों से संपर्क करेगी।"
+    jobPosted:"नौकरी पोस्ट की गई:", statusOpen:"खुली", statusClosed:"बंद"
   }
 };
 function t(key){ const v = (STRINGS[LANG] && STRINGS[LANG][key]); return v!==undefined ? v : (STRINGS.en[key]!==undefined ? STRINGS.en[key] : key); }
@@ -1065,7 +1044,6 @@ function escapeHtml(s){ return (s||"").toString().replace(/[&<>"']/g, m=>({"&":"
    ============================================================ */
 const VIEW_TITLE_KEYS = {overview:"overview", addperson:"registerPerson", people:"peopleDb", categories:"jobCategories", jobs:"jobsTitle"};
 function goto(view){
-  if(view==="people" && ROLE!=="admin") view = "overview";
   currentView = view;
   document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));
   document.getElementById("view-"+view).classList.add("active");
@@ -1094,49 +1072,23 @@ document.getElementById("drawerBackdrop").addEventListener("click", ()=>{
 });
 
 /* ============================================================
-   ROLE (viewer / staff) — demo-only passcode, not real security
+   HEADER TEXT — single unified experience, no role gating
    ============================================================ */
-function applyRole(){
-  const pill = document.getElementById("rolePill");
-  const btn = document.getElementById("roleSwitchBtn");
-  const isAdmin = ROLE === "admin";
-  pill.textContent = isAdmin ? t("staffLabel") : t("viewerLabel");
-  pill.className = "role-pill " + (isAdmin ? "admin" : "viewer");
-  btn.textContent = isAdmin ? t("switchToViewer") : t("switchToStaff");
-  document.querySelectorAll('[data-admin-only="1"]').forEach(el=>{ el.style.display = isAdmin ? "" : "none"; });
-  if(!isAdmin && currentView==="people") goto("overview");
-  document.getElementById("navAddPersonLabel").textContent = isAdmin ? t("navAddPersonAdmin") : t("navAddPersonViewer");
-  document.getElementById("heroAddBtn").textContent = isAdmin ? t("heroAddAdmin") : t("heroAddViewer");
-  document.getElementById("addPersonHeading").textContent = isAdmin ? t("addPersonHeadingAdmin") : t("addPersonHeadingViewer");
-  document.getElementById("addPersonSub").textContent = isAdmin ? t("addPersonSubAdmin") : t("addPersonSubViewer");
-  if(currentView==="overview") document.getElementById("topbarTitle").textContent = t(VIEW_TITLE_KEYS[currentView]);
+function refreshHeaderTexts(){
+  document.getElementById("navAddPersonLabel").textContent = t("navAddPerson");
+  document.getElementById("heroAddBtn").textContent = t("heroAdd");
+  document.getElementById("addPersonHeading").textContent = t("addPersonHeadingAdmin");
+  document.getElementById("addPersonSub").textContent = t("addPersonSubAdmin");
+  if(currentView) document.getElementById("topbarTitle").textContent = t(VIEW_TITLE_KEYS[currentView]);
   renderJobFormArea();
-  if(currentView==="jobs") renderJobs();
-  if(currentView==="people") renderPeopleTable();
-  if(currentView==="categories"){ currentCategoryId ? showCategoryDetail(currentCategoryId) : showCategoryList(); }
 }
-document.getElementById("roleSwitchBtn").addEventListener("click", ()=>{
-  if(ROLE==="admin"){ ROLE="viewer"; localStorage.setItem("brs_role",ROLE); applyRole(); toast(t("switchedViewer")); return; }
-  openModal(`
-    <h3>${t("staffSigninTitle")}</h3>
-    <p>${t("staffSigninDesc")}</p>
-    <div class="field"><label>${t("passcodeLabel")}</label><input type="text" id="passcodeInput" placeholder="${t("passcodePh")}"></div>
-    <div class="form-actions"><button class="btn ghost" id="passcodeCancel" type="button">${t("btnCancel")}</button><button class="btn primary" id="passcodeGo" type="button">${t("btnEnter")}</button></div>
-  `);
-  document.getElementById("passcodeCancel").onclick = closeModal;
-  document.getElementById("passcodeGo").onclick = ()=>{
-    const v = document.getElementById("passcodeInput").value.trim();
-    if(v==="setu123"){ ROLE="admin"; localStorage.setItem("brs_role",ROLE); applyRole(); closeModal(); toast(t("welcomeStaff")); goto("people"); }
-    else { toast(t("wrongPasscode")); }
-  };
-});
 document.getElementById("langToggleBtn").addEventListener("click", ()=>{
   LANG = LANG==="hi" ? "en" : "hi";
   localStorage.setItem("brs_lang", LANG);
   applyI18n();
   populateDistrictSelect();
   populateVsSelect(document.getElementById("districtSelect").value, document.getElementById("vsSelect").value);
-  applyRole();
+  refreshHeaderTexts();
   renderOverview();
   if(currentView==="addperson"){ renderCategoryPicker(); }
   if(currentView==="people") renderPeopleTable();
@@ -1366,19 +1318,8 @@ document.getElementById("personForm").addEventListener("submit", e=>{
   saveDB();
   resetPersonForm();
   refreshFilterOptions();
-  if(ROLE==="admin"){
-    if(isNew) toast(name + " " + t("personAdded"));
-    goto("people");
-  } else {
-    const catLabels = person.categories.map(c=>CAT_BY_ID[c]?catLabel(CAT_BY_ID[c]):c).join(", ");
-    openModal(`
-      <h3>${t("thanksName")}, ${escapeHtml(name)}!</h3>
-      <p>${t("addedUnder")} <b>${escapeHtml(catLabels)}</b> (${person.collarType==="white"?t("professionalWord"):t("skilledTradeWord")}).</p>
-      <p>${t("teamReviews")} ${escapeHtml(person.district)}.</p>
-      <div class="form-actions"><button class="btn primary" type="button" id="closeSuccessBtn">${t("seeOpenJobsBtn")}</button></div>
-    `);
-    document.getElementById("closeSuccessBtn").onclick = ()=>{ closeModal(); goto("jobs"); };
-  }
+  if(isNew) toast(name + " " + t("personAdded"));
+  goto("people");
 });
 document.getElementById("resetFormBtn").addEventListener("click", resetPersonForm);
 function resetPersonForm(){
@@ -1572,7 +1513,6 @@ function showCategoryDetail(catId){
   const people = DB.people.filter(p=>p.categories.includes(catId));
   const openJobs = DB.jobs.filter(j=>j.category===catId && j.status==="open");
   document.getElementById("catDetailSub").textContent = `${people.length} ${t("registeredWord")} · ${openJobs.length} ${openJobs.length===1?t("openJobWord"):t("openJobsWord")}`;
-  const isAdmin = ROLE==="admin";
   const list = document.getElementById("catDetailList");
   if(!people.length){
     list.innerHTML = `<div class="empty-state"><p>${t("noOneCategory")} ${catLabel(cat)} ${t("yetWord")}</p></div>`;
@@ -1582,28 +1522,26 @@ function showCategoryDetail(catId){
     <div class="detail-row">
       <div class="who">
         <b>${escapeHtml(p.name)}</b>
-        <span>${escapeHtml(p.district)}${p.vidhanSabha?" · "+escapeHtml(p.vidhanSabha):""} · ${escapeHtml(p.eduLevel||"—")}${isAdmin && p.mobile ? " · "+escapeHtml(p.mobile) : ""}</span>
+        <span>${escapeHtml(p.district)}${p.vidhanSabha?" · "+escapeHtml(p.vidhanSabha):""} · ${escapeHtml(p.eduLevel||"—")}${p.mobile ? " · "+escapeHtml(p.mobile) : ""}</span>
       </div>
-      ${isAdmin ? `<button class="btn small" data-shortlist="${p.id}">${t("btnShortlist")}</button>` : `<span class="tag ${p.collarType}">${p.collarType==="white"?t("professional"):t("skilledTrade")}</span>`}
+      <button class="btn small" data-shortlist="${p.id}">${t("btnShortlist")}</button>
     </div>
   `).join("");
-  if(isAdmin){
-    list.querySelectorAll("[data-shortlist]").forEach(btn=>btn.addEventListener("click", ()=>{
-      const openInCat = DB.jobs.filter(j=>j.category===catId && j.status==="open");
-      if(!openInCat.length){ toast(t("noOpenJobsCategory")); return; }
-      openModal(`
-        <h3>${t("shortlistTitle")} ${escapeHtml(DB.people.find(p=>p.id===btn.dataset.shortlist).name)}</h3>
-        <p>${t("shortlistDesc")} ${catLabel(cat)} ${t("shortlistDescEnd")}</p>
-        <div class="field"><select id="shortlistJobSelect">${openInCat.map(j=>`<option value="${j.id}">${escapeHtml(j.title)} — ${escapeHtml(j.employer)}</option>`).join("")}</select></div>
-        <div class="form-actions"><button class="btn ghost" type="button" id="slCancel">${t("btnCancel")}</button><button class="btn primary" type="button" id="slGo">${t("btnShortlist")}</button></div>
-      `);
-      document.getElementById("slCancel").onclick = closeModal;
-      document.getElementById("slGo").onclick = ()=>{
-        toast(t("shortlistedToast"));
-        closeModal();
-      };
-    }));
-  }
+  list.querySelectorAll("[data-shortlist]").forEach(btn=>btn.addEventListener("click", ()=>{
+    const openInCat = DB.jobs.filter(j=>j.category===catId && j.status==="open");
+    if(!openInCat.length){ toast(t("noOpenJobsCategory")); return; }
+    openModal(`
+      <h3>${t("shortlistTitle")} ${escapeHtml(DB.people.find(p=>p.id===btn.dataset.shortlist).name)}</h3>
+      <p>${t("shortlistDesc")} ${catLabel(cat)} ${t("shortlistDescEnd")}</p>
+      <div class="field"><select id="shortlistJobSelect">${openInCat.map(j=>`<option value="${j.id}">${escapeHtml(j.title)} — ${escapeHtml(j.employer)}</option>`).join("")}</select></div>
+      <div class="form-actions"><button class="btn ghost" type="button" id="slCancel">${t("btnCancel")}</button><button class="btn primary" type="button" id="slGo">${t("btnShortlist")}</button></div>
+    `);
+    document.getElementById("slCancel").onclick = closeModal;
+    document.getElementById("slGo").onclick = ()=>{
+      toast(t("shortlistedToast"));
+      closeModal();
+    };
+  }));
 }
 document.getElementById("catBackBtn").addEventListener("click", showCategoryList);
 
@@ -1612,7 +1550,6 @@ document.getElementById("catBackBtn").addEventListener("click", showCategoryList
    ============================================================ */
 function renderJobFormArea(){
   const wrap = document.getElementById("jobFormWrap");
-  if(ROLE!=="admin"){ wrap.innerHTML=""; return; }
   wrap.innerHTML = `
     <div class="card card-pad">
       <div class="form-section-title" style="margin-bottom:6px;">${t("postJobTitle")}</div>
@@ -1648,7 +1585,6 @@ function renderJobs(){
   }).sort((a,b)=>b.createdAt-a.createdAt);
   const grid = document.getElementById("jobGrid");
   document.getElementById("jobsEmpty").style.display = jobs.length ? "none" : "flex";
-  const isAdmin = ROLE==="admin";
   grid.innerHTML = jobs.map(j=>{
     const cat = CAT_BY_ID[j.category];
     return `<div class="card job-card">
@@ -1656,18 +1592,12 @@ function renderJobs(){
       <div class="meta"><span>${cat?catLabel(cat):j.category}</span><span>${escapeHtml(j.district)}</span><span>${j.vacancies} ${j.vacancies===1?t("openingWord"):t("openingsWord")}</span><span class="num">${escapeHtml(j.wage)}</span></div>
       ${j.description?`<p class="desc">${escapeHtml(j.description)}</p>`:""}
       <div class="foot">
-        ${isAdmin ? `
-          <button class="btn small" data-match="${j.id}">${t("matchingCandidates")}</button>
-          <button class="btn small" data-toggle="${j.id}">${j.status==="open"?t("btnClose"):t("btnReopen")}</button>
-          <button class="btn small danger" data-deljob="${j.id}">${t("btnDelete")}</button>
-        ` : `<button class="btn small primary" data-interest="${j.id}">${t("imInterested")}</button><span style="font-size:11.5px;color:var(--ink-soft);align-self:center;">${j.interest||0} ${t("interestedWord")}</span>`}
+        <button class="btn small" data-match="${j.id}">${t("matchingCandidates")}</button>
+        <button class="btn small" data-toggle="${j.id}">${j.status==="open"?t("btnClose"):t("btnReopen")}</button>
+        <button class="btn small danger" data-deljob="${j.id}">${t("btnDelete")}</button>
       </div>
     </div>`;
   }).join("");
-  grid.querySelectorAll("[data-interest]").forEach(b=>b.addEventListener("click", ()=>{
-    const j = DB.jobs.find(x=>x.id===b.dataset.interest); j.interest=(j.interest||0)+1; saveDB(); renderJobs();
-    toast(t("interestThanks"));
-  }));
   grid.querySelectorAll("[data-toggle]").forEach(b=>b.addEventListener("click", ()=>{
     const j = DB.jobs.find(x=>x.id===b.dataset.toggle); j.status = j.status==="open"?"closed":"open"; saveDB(); renderJobs(); renderOverview();
   }));
@@ -1702,7 +1632,7 @@ function init(){
   renderLanguageChips();
   renderCategoryPicker();
   refreshFilterOptions();
-  applyRole();
+  refreshHeaderTexts();
   renderOverview();
   goto("overview");
 }
